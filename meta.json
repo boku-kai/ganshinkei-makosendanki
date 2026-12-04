@@ -1,0 +1,122 @@
+{
+ "id": "w059",
+ "repo": "ganshinkei-makosendanki",
+ "repository": "https://github.com/boku-kai/ganshinkei-makosendanki",
+ "title": "顔真卿 麻姑仙壇記",
+ "writer": "顔真卿",
+ "script": "楷書",
+ "era": "唐",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E9%A2%9C%E7%9C%9F%E5%8D%BF%E5%A4%A7%E5%AD%97%E9%BA%BB%E5%A7%91%E4%BB%99%E5%9D%9B%E8%AE%B0_3.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/6f/%E5%AE%8B%E6%8B%93_%E9%A2%9C%E7%9C%9F%E5%8D%BF%E5%A4%A7%E5%AD%97%E9%BA%BB%E5%A7%91%E4%BB%99%E5%9D%9B%E8%AE%B0_3.jpg",
+   "width": 2093,
+   "height": 1762,
+   "license": "Public domain",
+   "artist": "Yan Zhenqing",
+   "credit": "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00000146",
+   "description": "",
+   "date": "Song dynasty (960–1279)"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E9%A2%9C%E7%9C%9F%E5%8D%BF%E5%A4%A7%E5%AD%97%E9%BA%BB%E5%A7%91%E4%BB%99%E5%9D%9B%E8%AE%B0_36.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%E5%AE%8B%E6%8B%93_%E9%A2%9C%E7%9C%9F%E5%8D%BF%E5%A4%A7%E5%AD%97%E9%BA%BB%E5%A7%91%E4%BB%99%E5%9D%9B%E8%AE%B0_36.jpg",
+   "width": 2189,
+   "height": 1843,
+   "license": "Public domain",
+   "artist": "Yan Zhenqing",
+   "credit": "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00000146",
+   "description": "",
+   "date": "Song dynasty (960–1279)"
+  },
+  {
+   "file": "images/03.jpg",
+   "thumb": "thumbs/03.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E9%A2%9C%E7%9C%9F%E5%8D%BF%E5%A4%A7%E5%AD%97%E9%BA%BB%E5%A7%91%E4%BB%99%E5%9D%9B%E8%AE%B0_27.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/7/77/%E5%AE%8B%E6%8B%93_%E9%A2%9C%E7%9C%9F%E5%8D%BF%E5%A4%A7%E5%AD%97%E9%BA%BB%E5%A7%91%E4%BB%99%E5%9D%9B%E8%AE%B0_27.jpg",
+   "width": 2165,
+   "height": 1838,
+   "license": "Public domain",
+   "artist": "Yan Zhenqing",
+   "credit": "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00000146",
+   "description": "",
+   "date": "Song dynasty (960–1279)"
+  },
+  {
+   "file": "images/04.jpg",
+   "thumb": "thumbs/04.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E9%A2%9C%E7%9C%9F%E5%8D%BF%E5%A4%A7%E5%AD%97%E9%BA%BB%E5%A7%91%E4%BB%99%E5%9D%9B%E8%AE%B0_39.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/5/59/%E5%AE%8B%E6%8B%93_%E9%A2%9C%E7%9C%9F%E5%8D%BF%E5%A4%A7%E5%AD%97%E9%BA%BB%E5%A7%91%E4%BB%99%E5%9D%9B%E8%AE%B0_39.jpg",
+   "width": 2170,
+   "height": 1834,
+   "license": "Public domain",
+   "artist": "Yan Zhenqing",
+   "credit": "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00000146",
+   "description": "",
+   "date": "Song dynasty (960–1279)"
+  },
+  {
+   "file": "images/05.jpg",
+   "thumb": "thumbs/05.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E9%A2%9C%E7%9C%9F%E5%8D%BF%E5%A4%A7%E5%AD%97%E9%BA%BB%E5%A7%91%E4%BB%99%E5%9D%9B%E8%AE%B0_35.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/b2/%E5%AE%8B%E6%8B%93_%E9%A2%9C%E7%9C%9F%E5%8D%BF%E5%A4%A7%E5%AD%97%E9%BA%BB%E5%A7%91%E4%BB%99%E5%9D%9B%E8%AE%B0_35.jpg",
+   "width": 2213,
+   "height": 1853,
+   "license": "Public domain",
+   "artist": "Yan Zhenqing",
+   "credit": "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00000146",
+   "description": "",
+   "date": "Song dynasty (960–1279)"
+  },
+  {
+   "file": "images/06.jpg",
+   "thumb": "thumbs/06.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E9%A2%9C%E7%9C%9F%E5%8D%BF%E5%A4%A7%E5%AD%97%E9%BA%BB%E5%A7%91%E4%BB%99%E5%9D%9B%E8%AE%B0_15.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/5/58/%E5%AE%8B%E6%8B%93_%E9%A2%9C%E7%9C%9F%E5%8D%BF%E5%A4%A7%E5%AD%97%E9%BA%BB%E5%A7%91%E4%BB%99%E5%9D%9B%E8%AE%B0_15.jpg",
+   "width": 2126,
+   "height": 1800,
+   "license": "Public domain",
+   "artist": "Yan Zhenqing",
+   "credit": "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00000146",
+   "description": "",
+   "date": "Song dynasty (960–1279)"
+  },
+  {
+   "file": "images/07.jpg",
+   "thumb": "thumbs/07.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E9%A2%9C%E7%9C%9F%E5%8D%BF%E5%A4%A7%E5%AD%97%E9%BA%BB%E5%A7%91%E4%BB%99%E5%9D%9B%E8%AE%B0_14.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/9/94/%E5%AE%8B%E6%8B%93_%E9%A2%9C%E7%9C%9F%E5%8D%BF%E5%A4%A7%E5%AD%97%E9%BA%BB%E5%A7%91%E4%BB%99%E5%9D%9B%E8%AE%B0_14.jpg",
+   "width": 2122,
+   "height": 1838,
+   "license": "Public domain",
+   "artist": "Yan Zhenqing",
+   "credit": "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00000146",
+   "description": "",
+   "date": "Song dynasty (960–1279)"
+  },
+  {
+   "file": "images/08.jpg",
+   "thumb": "thumbs/08.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E9%A2%9C%E7%9C%9F%E5%8D%BF%E5%A4%A7%E5%AD%97%E9%BA%BB%E5%A7%91%E4%BB%99%E5%9D%9B%E8%AE%B0_19.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/6f/%E5%AE%8B%E6%8B%93_%E9%A2%9C%E7%9C%9F%E5%8D%BF%E5%A4%A7%E5%AD%97%E9%BA%BB%E5%A7%91%E4%BB%99%E5%9D%9B%E8%AE%B0_19.jpg",
+   "width": 2088,
+   "height": 1800,
+   "license": "Public domain",
+   "artist": "Yan Zhenqing",
+   "credit": "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00000146",
+   "description": "",
+   "date": "Song dynasty (960–1279)"
+  }
+ ],
+ "books": []
+}
