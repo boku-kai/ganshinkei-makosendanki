@@ -1,0 +1,25 @@
+{
+ "id": "w059",
+ "title": "顔真卿 麻姑仙壇記",
+ "yomi": "がんしんけいまこせんだんき",
+ "aliases": [],
+ "writer": "顔真卿",
+ "writerYomi": "がんしんけい",
+ "script": "楷書",
+ "era": "唐",
+ "country": "中国",
+ "witnesses": [
+  {
+   "name": "顔真卿 麻姑仙壇記",
+   "kind": "",
+   "holder": "",
+   "source": "npm-commons",
+   "url": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E5%B8%96000003_%E5%94%90%E6%90%A8%E9%A1%8F%E7%9C%9F%E5%8D%BF%E9%BA%BB%E5%A7%91%E4%BB%99%E5%A3%87%E8%A8%98_%E5%8D%B7.pdf",
+   "images": "7 画像",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  }
+ ]
+}
